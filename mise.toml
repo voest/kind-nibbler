@@ -43,7 +43,7 @@ run = "RENOVATE_CONFIG_FILE=renovate.json renovate --platform=local --dry-run=lo
 "github:controlplaneio-fluxcd/flux-operator" = { version = "0.64.0", matching = "operator_" }
 "github:envoyproxy/gateway" = { version = "1.10.0", matching = "egctl", bin_path = "bin/linux/amd64" }
 "github:komodorio/helm-dashboard" = "2.1.4"
-"npm:renovate" = { version = "44", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
+"npm:renovate" = { version = "45", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 cilium-cli = "0.20.3"
 cilium-hubble = "1.20.4"
 cmctl = "2.6.2"
